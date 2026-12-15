@@ -29,6 +29,7 @@ footer{padding:24px 32px 32px;text-align:center;color:#101828;font-size:13px}
 <img class="illustration" src="/maintenance.jpg" alt="Illustration of a website under construction">
 <h1>We're rebuilding</h1>
 <p>Suvora Tech is now part of CodeLabs. Our new website is under construction — back soon.</p>
+<p style="font-size:15px"><a href="mailto:hello@codelabs.space" style="color:#FF5A00;text-decoration:none;font-weight:600">hello@codelabs.space</a></p>
 </main>
 <footer>CodeLabs · Karachi, Pakistan · Formerly Suvora Tech</footer>
 </body>
