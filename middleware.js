@@ -12,15 +12,16 @@ export default function middleware() {
 <meta name="description" content="Suvora Tech is now part of CodeLabs. Our new website is under construction — back soon.">
 <style>
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#ffffff;color:#101828;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
-header{padding:28px 32px}
-.brand{color:#101828;font-size:28px;font-weight:700;line-height:1;letter-spacing:-.03em}
+body{margin:0;min-height:100dvh;display:flex;flex-direction:column;justify-content:center;box-sizing:border-box;padding:16px;background:#ffffff;color:#101828;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+header{margin:0;padding:0;text-align:center}
+.brand{color:#101828;font-size:clamp(26px,4vw,36px);font-weight:700;line-height:1;letter-spacing:-.03em}
 .brand .labs{color:#FF5A00;font-weight:700}
-main{flex:1;width:min(680px,calc(100% - 48px));margin:0 auto;padding:24px 0 48px;text-align:center}
-.illustration{display:block;width:100%;max-width:560px;height:auto;margin:0 auto 36px}
-h1{margin:0 0 16px;color:#101828;font-size:40px;font-weight:700;line-height:1.15;letter-spacing:-.03em}
-p{margin:0 auto;max-width:560px;color:#101828;font-size:17px;line-height:1.65}
-footer{padding:24px 32px 32px;text-align:center;color:#101828;font-size:13px}
+main{display:flex;flex-direction:column;justify-content:center;align-items:center;box-sizing:border-box;width:100%;max-width:680px;margin:0 auto;padding:16px;text-align:center}
+.illustration{display:block;width:100%;max-width:min(420px,80vw);height:auto;max-height:38dvh;object-fit:contain;margin:0 auto}
+h1{margin:8px 0;color:#101828;font-size:clamp(28px,5vw,44px);font-weight:700;line-height:1.15;letter-spacing:-.03em}
+p{margin:8px auto;max-width:560px;color:#101828;font-size:16px;line-height:1.5}
+.email{margin:6px auto;font-size:15px;line-height:1.5}
+footer{margin-top:12px;padding:0;text-align:center;color:#101828;font-size:13px;line-height:1.5}
 </style>
 </head>
 <body>
@@ -29,7 +30,7 @@ footer{padding:24px 32px 32px;text-align:center;color:#101828;font-size:13px}
 <img class="illustration" src="/maintenance.jpg" alt="Illustration of a website under construction">
 <h1>We're rebuilding</h1>
 <p>Suvora Tech is now part of CodeLabs. Our new website is under construction — back soon.</p>
-<p style="font-size:15px"><a href="mailto:hello@codelabs.space" style="color:#FF5A00;text-decoration:none;font-weight:600">hello@codelabs.space</a></p>
+<p class="email"><a href="mailto:hello@codelabs.space" style="color:#FF5A00;text-decoration:none;font-weight:600">hello@codelabs.space</a></p>
 </main>
 <footer>CodeLabs · Karachi, Pakistan · Formerly Suvora Tech</footer>
 </body>
