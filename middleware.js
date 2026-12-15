@@ -1,9 +1,11 @@
-export const config = { matcher: '/((?!sitemap.xml|robots.txt|favicon.jpeg|maintenance.jpg).*)' };
+export const config = { matcher: '/((?!sitemap.xml|robots.txt|favicon.jpeg|favicon.png|og-image.png|maintenance.jpg).*)' };
 
 export default function middleware() {
   const html = `<!doctype html>
 <html lang="en">
 <head>
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta property="og:image" content="https://www.codelabs.space/og-image.png">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CodeLabs — Under maintenance</title>
@@ -31,5 +33,5 @@ footer{padding:24px 32px 32px;text-align:center;color:#101828;font-size:13px}
 <footer>CodeLabs · Karachi, Pakistan · Formerly Suvora Tech</footer>
 </body>
 </html>`;
-  return new Response(html, { status: 200, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
+  return new Response(html, { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'Retry-After': '86400' } });
 }
