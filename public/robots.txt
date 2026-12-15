@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://suvora.tech/sitemap.xml
+Sitemap: https://www.codelabs.space/sitemap.xml
